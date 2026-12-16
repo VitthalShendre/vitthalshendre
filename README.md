@@ -1,5 +1,5 @@
 # 💫 About Me:
-🔭 Currently working on Java & Python Full Stack projects.<br><br>👯 Looking to collaborate on Java, Python & Web Development projects.<br><br>🤝 Looking for help with Spring Boot, Django & Advanced SQL.<br><br>🌱 Currently learning Java, Python, Spring Boot, Django & Database Management.<br><br>💬 Ask me about Java, Python, SQL, HTML, CSS & My Projects.<br><br>⚡ Fun fact: Cricket lover, tech enthusiast, and passionate learner!
+🔭 Currently working on Java & Python Full Stack projects.<br><br>👯 Looking to collaborate on Java, Python & Web Development projects.<br><br>🤝 Looking for help with Spring Boot, Django & Advanced SQL.<br><br>🌱 Currently learning Java, Python, Spring Boot, Django & Database Management.<br><br>💬 Ask me about Java, Python, SQL, HTML, CSS & My Projects.<br><br>⚡ Fun fact: Cricket lover,Free fire lover, Coc lover, tech enthusiast, and passionate learner!
 
 
 ## 🌐 Socials:
